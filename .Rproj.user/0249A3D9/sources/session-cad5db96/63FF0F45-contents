@@ -1,0 +1,177 @@
+---
+title: "MEin3D MSDM CEP"
+subtitle: "Proposal Presentation"
+author: "Jessica Garcia"
+institute: "Cal Poly Pomona"
+date: today
+format: 
+  revealjs:
+    theme: serif
+    width: 1600
+    height: 900
+    footer: MEin3D Revealjs Presentation
+    transition: slide
+    transition-speed: default
+    incremental: false
+    toc: true
+    toc-depth: 1
+    slide-number: true
+    scrollable: true
+    smaller: true
+    code-fold: false
+    code-overflow: wrap
+    number-sections: false
+    number-depth: 5
+    embed-resources: true
+    css: styles.css
+editor: visual
+execute: 
+  echo: true
+  freeze: auto
+---
+
+## Table of Contents
+
+1.  Introduction
+
+2.  Literature Review
+
+3.  Methods
+
+4.  Results
+
+5.  References
+
+## Introduction
+
+![](images/Image.jpeg){fig-align="center" width="242"}
+
+### 1. Business Problem
+
+#### MEin3D's business problem is **they do not currently have an email campaign, all emails are done manually and not automated. In addition, all emails that have been sent out have been order based.** 
+
+### 2. Analytics Objective
+
+**Develop an email engagement framework for MEin3D that conceptualized customer engagement as a multi-stage funnel, capturing the extent, depth, and early-stage drop-off of recipient responses. Using a non-personalized control email campaign, this study establishes baseline engagement levels by measuring key behavioral indicators at each funnel stage, including deliverability, opens, clicks, and stage-to-stage attrition. This baseline serves as a reference point for evaluating and attributing changes in engagement (customer reactions) outcomes to AI-personalized email campaigns in subsequent analyses.**
+
+### 3. Importance
+
+#### It is important because it will increase email subscribers, increase customers and increase purchases of a figurine or magnet. 
+
+## Literature Review
+
+### 1. Relevant Consumer Behavior Theory/Models
+
+-   AIDA Model – Stages of attention → action (Strong, 1925)
+
+-   Elaboration Likelihood Model (ELM) – Central vs. peripheral processing (Petty & Cacioppo, 1986)
+
+-   Cialdini’s Persuasion Principles – Relevance, liking, authority (Cialdini, 2006)
+
+-   Theory of Planned Behavior (TPB) – Attitudes, norms, perceived control (Ajzen, 1991)
+
+-   Technology Acceptance Model (TAM) – Usefulness & ease of use (Davis, 1989)
+
+-   Expectation–Confirmation Theory – Meeting expectations builds trust (Oliver, 1980)
+
+-   Fogg Behavior Model – Motivation, ability, prompts (Fogg, 2009)
+
+-   Choice Architecture – How design nudges behavior (Thaler & Sunstein, 2008)
+
+-   Digital Personalization Research – AI improves engagement (Edim et al., 2021; Venkatasubramaniam et al., 2025)
+
+### 2. Assessment of the adequateness of the gathered information/data in solving business problems.
+
+#### Our team will gather the email list data, reach out to current customers, fix the website, and create more engaging social media content. 
+
+### 3. Need for additional analysis to address business problem. 
+
+#### No additional analysis needed. 
+
+## Methods
+
+1.  Data and Sampling
+
+    -   Individuals who have interacted with MEin3D’s digital ecosystem, Includes but not limited to:
+
+        -   Past customers (in-person transactions)
+
+        -   New leads collected during the testing period
+
+        -   Survey respondents (trust + intent)
+
+2.  Data wrangling
+
+    -   Remove duplicate contacts, standardize formats
+
+    -   Assign anonymized participant IDs for merging datasets
+
+3.  Sample characteristics
+
+    -   Estimated adult audience: 18–50+ years old
+
+    -   Gender: Male, Female
+
+    -   Location: Greater Los Angeles
+
+    -   In-person shoppers with potential for repeat visits
+
+    -   Includes creators, hobbyists, and gift-motivated parents
+
+    -   Purchases often tied to events, celebrations, and personal projects
+
+4.  Measures
+
+    -   Email type (personalized vs non-personalized)
+
+    -   Personalization features (Subject line, CTA phrasing, visuals, Recommendation section)
+
+    -   Customer segment (new vs prior customer, cretor, hobbyist, parents)
+
+    -   Follow-up Sequence Type (AI-triggered vs generic timing)
+
+    -   Engagement metrics: Deliverability → Open → Click → Drop-off
+
+    -   Trust score: survey Likert-scale (1–5 or 1-7)
+
+    -   Booking intent: CTA clicks, Booking form starts & completions, Repeat engagement with follow-ups
+
+    -   Device type (mobile vs desktop), Email send time, Campaign exposure history
+
+    → Keeps tests fair & reduces bias in results, tieds to personalization strategy
+
+5.  Analytics Methods
+
+    -   Purposive sampling to target active customers and qualified prospects
+
+    -   Convenience sampling for survey distribution
+
+    -   Random assignment planned for future A/B email testing (AO1, AO2, AO4, AO5)
+
+    ## References
+
+    -   Bartsch, F., Zeugner-Roth, K. P., & Katsikeas, C. S. (2021). Consumer authenticity seeking: conceptualization, measurement, and contingent effects. Journal of the Academy of Marketing Science, 50(2), 296–323.
+
+    -   Brown, W., Johnson, O., & Wilson, G. (2024, July 30). Examining the role of mobile applications in transforming retail marketing strategies \[Preprint\]. Preprints.org. https://www.preprints.org/frontend/manuscript/5632b524b92aab5882f0b54e37efb55d/download_pub
+
+    -   Edim, G. S., Etim, J. E., Nnana, A. N., & Okeowo, V. O. (2021). E-marketing strategies and performance of small and medium-sized enterprises: A new-normal agenda. Journal of Business and Management Studies, 3(2), 162–172.
+
+    -   Morgan, R. M., & Hunt, S. D. (1994). The commitment-trust theory of relationship marketing. Journal of Marketing, 58(3), 20–38.
+
+    -   Nunes, J. C., Ordanini, A., & Giambastiani, G. (2021). The concept of authenticity: What it means to consumers. Journal of Marketing, 85(4), 1–20.
+
+    -   Oliver, R. L. (1980). A cognitive model of the antecedents and consequences of satisfaction decisions. Journal of Marketing Research, 17(4), 460–469.
+
+    -   Petty, R. E., & Cacioppo, J. T. (1986). Communication and persuasion: Central and peripheral routes to attitude change.Springer.
+
+    -   Venkatasubramaniam, G., Ghinea, G., Hone, K., & Li, Y. (2025). Personalized email marketing with agentic AI. MATEC Web of Conferences, 413, 06001. https://doi.org/10.1051/matecconf/202541306001
+
+    -   Blattberg, R. C., Kim, B.-D., & Neslin, S. A. (2008). Database marketing: Analyzing and managing customers. Springer.
+
+    -   Fader, P. S., & Hardie, B. G. S. (2009). Probability models for customer-base analysis. Journal of Interactive Marketing, 23(1), 61–69.
+
+    -   Kotler, P., & Keller, K. L. (2016). Marketing management (15th ed.). Pearson.
+
+    -   Peppers, D., & Rogers, M. (2017). Managing customer relationships: A strategic framework (3rd ed.). Wiley.
+
+    -   Smith, W. R. (1956). Product differentiation and market segmentation as alternative marketing strategies. Journal of Marketing, 21(1), 3–8.

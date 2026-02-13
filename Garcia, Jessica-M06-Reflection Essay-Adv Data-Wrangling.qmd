@@ -1,0 +1,25 @@
+---
+title: "M06-Adv-DataWrang.qmd"
+author: "Jessica Garcia"
+date: today
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+# Reflection Assignment
+
+![](images/Image 2.jpeg){width="385"}
+
+::: callout-note
+## Quarto image
+:::
+
+Step 1.
