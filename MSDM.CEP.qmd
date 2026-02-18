@@ -176,4 +176,4 @@ execute:
 
     -   Smith, W. R. (1956). Product differentiation and market segmentation as alternative marketing strategies. Journal of Marketing, 21(1), 3–8.
 
-Testing Testing Testing
+Testing Testing
